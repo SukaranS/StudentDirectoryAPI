@@ -1,4 +1,4 @@
-﻿BY Chandru/AI&DS
+﻿BY Sukaran S/AI&DS
 # Module 6 – ASP.NET Core Web API
 
 ## Project Title
